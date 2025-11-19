@@ -154,7 +154,7 @@ export default function Home() {
                   Radarım
                 </p>
                 <span className="rounded-full bg-emerald-300/20 px-3 py-1 text-xs text-emerald-200">
-                  2025 odak alanları
+                  2026 odak alanları
                 </span>
               </div>
               <ul className="space-y-4 text-sm text-slate-100">
