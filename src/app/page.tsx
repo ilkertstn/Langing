@@ -403,7 +403,7 @@ export default function Home() {
           <div className="flex gap-4">
             <a
               className="hover:text-white"
-              href="https://www.linkedin.com/in/ilkertstn"
+              href="https://www.linkedin.com/in/ilker-ta%C5%9Ftan-90402217a/?originalSubdomain=tr"
               target="_blank"
               rel="noreferrer"
             >
