@@ -403,7 +403,7 @@ export default function Home() {
           <div className="flex gap-4">
             <a
               className="hover:text-white"
-              href="https://www.linkedin.com/in/ilkertastan"
+              href="https://www.linkedin.com/in/ilkertstn"
               target="_blank"
               rel="noreferrer"
             >
@@ -411,13 +411,13 @@ export default function Home() {
             </a>
             <a
               className="hover:text-white"
-              href="https://github.com"
+              href="https://github.com/ilkertstn"
               target="_blank"
               rel="noreferrer"
             >
               GitHub
             </a>
-            <a className="hover:text-white" href="mailto:hello@ilkertastan.com">
+            <a className="hover:text-white" href="mailto:ilkertstn@gmail.com">
               Mail
             </a>
           </div>
